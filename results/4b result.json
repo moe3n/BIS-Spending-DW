@@ -1,0 +1,732 @@
+ {
+    "HighSpendExpenseTypes": [
+        {
+            "ExpenseTypeName": "Current Grants To Private Sector - NPISH",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 15916659.43,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 15507129.14
+        },
+        {
+            "ExpenseTypeName": "Current Grants To Private Sector - NPISH",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 15302472.82,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 14892942.53
+        },
+        {
+            "ExpenseTypeName": "Current Grants To Private Sector - NPISH",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 14878704.71,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 14469174.42
+        },
+        {
+            "ExpenseTypeName": "Research and Development Expenditure",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 9933809.84,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 9524279.55
+        },
+        {
+            "ExpenseTypeName": "Capital Grants to Private Sector - Companies",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 9082270.10,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 8672739.81
+        },
+        {
+            "ExpenseTypeName": "Capital Grants to Private Sector - Companies",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 8694994.70,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 8285464.41
+        },
+        {
+            "ExpenseTypeName": "Current Grants To Private Sector - NPISH",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 7966545.81,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 7557015.52
+        },
+        {
+            "ExpenseTypeName": "Research and Development Expenditure",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 7166981.61,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 6757451.32
+        },
+        {
+            "ExpenseTypeName": "Research and Development Expenditure",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 5088530.74,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 4679000.45
+        },
+        {
+            "ExpenseTypeName": "Financing of Departmental Agencies",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 3111704.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2702173.71
+        },
+        {
+            "ExpenseTypeName": "Rentals Under Non-PFI Operating Leases - Buildings",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 2825123.37,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2415593.08
+        },
+        {
+            "ExpenseTypeName": "Financing of Departmental Agencies",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 2727496.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2317965.71
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Subsidies to Private Sector - Companies",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 2640877.88,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2231347.59
+        },
+        {
+            "ExpenseTypeName": "Grant-In-Aid to Arms Length Bodies",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 2606322.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2196791.71
+        },
+        {
+            "ExpenseTypeName": "Financing of Departmental Agencies",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 2516718.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2107187.71
+        },
+        {
+            "ExpenseTypeName": "Enforcement",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 2410007.68,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 2000477.39
+        },
+        {
+            "ExpenseTypeName": "Additions - Cost - Assets Under Construction - Freehold building",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 2384622.18,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1975091.89
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Subsidies to Private Sector - Companies",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 2333941.88,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1924411.59
+        },
+        {
+            "ExpenseTypeName": "Enforcement",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 2205470.60,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1795940.31
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Purchase of Goods & Services - Other",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 2122712.77,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1713182.48
+        },
+        {
+            "ExpenseTypeName": "Rentals Under Non-PFI Operating Leases - Buildings",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 2120076.15,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1710545.86
+        },
+        {
+            "ExpenseTypeName": "Grant-In-Aid to Arms Length Bodies",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 2062298.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1652767.71
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Subsidies to Private Sector - Companies",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 2054340.88,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1644810.59
+        },
+        {
+            "ExpenseTypeName": "Business Rates",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1998839.81,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1589309.52
+        },
+        {
+            "ExpenseTypeName": "Grant-In-Aid to Arms Length Bodies",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1992885.80,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1583355.51
+        },
+        {
+            "ExpenseTypeName": "Enforcement",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1860385.40,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1450855.11
+        },
+        {
+            "ExpenseTypeName": "Capital Grants To Private Sector - Persons & NPISH",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1850489.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1440958.71
+        },
+        {
+            "ExpenseTypeName": "Additions - Cost - Assets Under Construction - Freehold building",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1759472.18,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1349941.89
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Purchase of Goods & Services - Other",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1729509.80,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1319979.51
+        },
+        {
+            "ExpenseTypeName": "UKSBS - Service Costs",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1567698.20,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1158167.91
+        },
+        {
+            "ExpenseTypeName": "Financing of Departmental Agencies",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 1566074.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1156543.71
+        },
+        {
+            "ExpenseTypeName": "UKSBS - Service Costs",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1554073.90,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1144543.61
+        },
+        {
+            "ExpenseTypeName": "Business Rates",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1545225.96,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1135695.67
+        },
+        {
+            "ExpenseTypeName": "Capital Grants To Private Sector - Persons & NPISH",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1463226.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1053695.71
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Capital Grants to Private Sector - Companies",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1459254.50,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1049724.21
+        },
+        {
+            "ExpenseTypeName": "UKSBS - Service Costs",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1428222.20,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 1018691.91
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Purchase of Goods & Services - Other",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1395063.81,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 985533.52
+        },
+        {
+            "ExpenseTypeName": "Other Professional Services",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1393688.16,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 984157.87
+        },
+        {
+            "ExpenseTypeName": "Current Grants To Central Government",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1231951.30,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 822421.01
+        },
+        {
+            "ExpenseTypeName": "Minor Works",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1199036.22,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 789505.93
+        },
+        {
+            "ExpenseTypeName": "Administration of Grants and Awards",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1195391.50,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 785861.21
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Subsidies to Private Sector - Companies",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 1181290.44,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 771760.15
+        },
+        {
+            "ExpenseTypeName": "Hogg Robinson Group Travel (HRG)",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1179416.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 769885.71
+        },
+        {
+            "ExpenseTypeName": "Hogg Robinson Group Travel (HRG)",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1176002.77,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 766472.48
+        },
+        {
+            "ExpenseTypeName": "Current Grants To Central Government",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 1170849.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 761318.71
+        },
+        {
+            "ExpenseTypeName": "Administration of Grants and Awards",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1140780.20,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 731249.91
+        },
+        {
+            "ExpenseTypeName": "Facilities Management Contract",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1134861.07,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 725330.78
+        },
+        {
+            "ExpenseTypeName": "Facilities Management Contract",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 1132227.82,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 722697.53
+        },
+        {
+            "ExpenseTypeName": "Additions - Venture Capital Fund",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1126913.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 717382.71
+        },
+        {
+            "ExpenseTypeName": "Accommodation & Building Management",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 1111874.60,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 702344.31
+        },
+        {
+            "ExpenseTypeName": "Outsourced Programme Management",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1081792.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 672261.71
+        },
+        {
+            "ExpenseTypeName": "Other Professional Services",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 1062482.76,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 652952.47
+        },
+        {
+            "ExpenseTypeName": "Enforcement",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 966836.50,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 557306.21
+        },
+        {
+            "ExpenseTypeName": "Standard Desktop Services (PFI)",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 961226.01,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 551695.72
+        },
+        {
+            "ExpenseTypeName": "Standard Desktop Services (PFI)",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 961117.72,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 551587.43
+        },
+        {
+            "ExpenseTypeName": "Standard Desktop Services (PFI)",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 960716.27,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 551185.98
+        },
+        {
+            "ExpenseTypeName": "Additions - Cost - Assets Under Construction - Freehold building",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 959547.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 550016.71
+        },
+        {
+            "ExpenseTypeName": "Hogg Robinson Group Travel (HRG)",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 957994.40,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 548464.11
+        },
+        {
+            "ExpenseTypeName": "Project Management Costs",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 951326.40,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 541796.11
+        },
+        {
+            "ExpenseTypeName": "Additions - Venture Capital Fund",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 931897.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 522366.71
+        },
+        {
+            "ExpenseTypeName": "Economic Consultancy & Research",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 899475.08,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 489944.79
+        },
+        {
+            "ExpenseTypeName": "Capital Grants To Public Corporations (PCs)",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 893995.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 484464.71
+        },
+        {
+            "ExpenseTypeName": "New Loans - Student Loans",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 881892.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 472361.71
+        },
+        {
+            "ExpenseTypeName": "Project Management Costs",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 877640.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 468109.71
+        },
+        {
+            "ExpenseTypeName": "Minor Works",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 876389.26,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 466858.97
+        },
+        {
+            "ExpenseTypeName": "Recoveries Account - Other payables",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 865516.68,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 455986.39
+        },
+        {
+            "ExpenseTypeName": "Business Rates",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 861595.66,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 452065.37
+        },
+        {
+            "ExpenseTypeName": "Research and Development Expenditure",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 840792.64,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 431262.35
+        },
+        {
+            "ExpenseTypeName": "Additions - Venture Capital Fund",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 801234.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 391703.71
+        },
+        {
+            "ExpenseTypeName": "Outsourced Programme Management",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 797574.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 388043.71
+        },
+        {
+            "ExpenseTypeName": "Technical Advice \/ Services & Support",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 795390.62,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 385860.33
+        },
+        {
+            "ExpenseTypeName": "Administration of Grants and Awards",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 767060.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 357529.71
+        },
+        {
+            "ExpenseTypeName": "Capital Grants to Private Sector - Companies",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 763179.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 353648.71
+        },
+        {
+            "ExpenseTypeName": "Facilities Management Contract",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 755216.34,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 345686.05
+        },
+        {
+            "ExpenseTypeName": "Rentals Under Non-PFI Operating Leases - Buildings",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 739592.92,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 330062.63
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Purchase of Goods & Services - Other",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 734786.58,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 325256.29
+        },
+        {
+            "ExpenseTypeName": "Service Charges",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 711124.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 301593.71
+        },
+        {
+            "ExpenseTypeName": "Economic Consultancy & Research",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 691901.87,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 282371.58
+        },
+        {
+            "ExpenseTypeName": "Technical Advice \/ Services & Support",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 689408.90,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 279878.61
+        },
+        {
+            "ExpenseTypeName": "Minor Works",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 663820.85,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 254290.56
+        },
+        {
+            "ExpenseTypeName": "Advertising",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 660338.74,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 250808.45
+        },
+        {
+            "ExpenseTypeName": "Grant-In-Aid to Arms Length Bodies",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 648192.30,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 238662.01
+        },
+        {
+            "ExpenseTypeName": "Economic Consultancy & Research",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 645365.89,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 235835.60
+        },
+        {
+            "ExpenseTypeName": "Clearing Account - Cost - Assets Under Construction - Freehold building",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 642922.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 233391.71
+        },
+        {
+            "ExpenseTypeName": "Internal Audit Services",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 638670.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 229139.71
+        },
+        {
+            "ExpenseTypeName": "UKSBS - Service Costs",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 637340.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 227809.71
+        },
+        {
+            "ExpenseTypeName": "Hogg Robinson Group Travel (HRG)",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 625293.82,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 215763.53
+        },
+        {
+            "ExpenseTypeName": "Additions - Cost - Assets Under Construction - Freehold building",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 616237.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 206706.71
+        },
+        {
+            "ExpenseTypeName": "Telephone Helpline Services",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 583210.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 173679.71
+        },
+        {
+            "ExpenseTypeName": "Telephone Helpline Services",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 583188.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 173657.71
+        },
+        {
+            "ExpenseTypeName": "Service Charges",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 579065.78,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 169535.49
+        },
+        {
+            "ExpenseTypeName": "Financial Advice and Services",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 561028.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 151497.71
+        },
+        {
+            "ExpenseTypeName": "Minor Works",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 554545.14,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 145014.85
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Early Departure",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 544844.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 135313.71
+        },
+        {
+            "ExpenseTypeName": "Consultancy Expenditure",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 541915.69,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 132385.40
+        },
+        {
+            "ExpenseTypeName": "Consultancy Expenditure",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 531312.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 121781.71
+        },
+        {
+            "ExpenseTypeName": "Recoveries Account - Other payables",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 520678.60,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 111148.31
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Early Departure",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 477801.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 68270.71
+        },
+        {
+            "ExpenseTypeName": "International Subscriptions",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 460065.44,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 50535.15
+        },
+        {
+            "ExpenseTypeName": "Financial Advice and Services",
+            "PeriodEnding": "October",
+            "TwoMonthTotal": 455662.32,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 46132.03
+        },
+        {
+            "ExpenseTypeName": "Hire of Interim Managers",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 438740.72,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 29210.43
+        },
+        {
+            "ExpenseTypeName": "Economic Consultancy & Research",
+            "PeriodEnding": "June",
+            "TwoMonthTotal": 427826.57,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 18296.28
+        },
+        {
+            "ExpenseTypeName": "Utilisation of Provisions - Early Departure",
+            "PeriodEnding": "January",
+            "TwoMonthTotal": 419428.00,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 9897.71
+        },
+        {
+            "ExpenseTypeName": "Accounting Services",
+            "PeriodEnding": "August",
+            "TwoMonthTotal": 413258.40,
+            "GlobalAverageThreshold": 409530.29,
+            "AmountAboveAverage": 3728.11
+        }
+    ]
+}

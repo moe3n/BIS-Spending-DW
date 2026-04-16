@@ -1,0 +1,41 @@
+MonthName,ExpenseAreaName,TotalSpend,CurrentRank,PlacesMoved
+June,Finance & Commercial Group - Estates,3946823.79,1,New
+June,Knowledge & Innovation Group - DISABLED - AVAILABLE FOR FUTURE USE,3620753.54,2,New
+June,Enterprise & Skills Group - Enterprise Directorate,2787708.12,3,New
+June,Knowledge & Innovation Group - Innovation Directorate,2766848.43,4,New
+June,Economics & Markets - Consumer and Competition Policy,2442522.66,5,New
+June,Knowledge & Innovation Group - International Knowledge and Innovation,2199057.33,6,New
+June,Finance & Commercial Group - Information and Technology Directorate,1763085.00,7,New
+June,Business & Local Growth - Advanced Manufacturing Services,1673194.37,8,New
+June,Enterprise & Skills Group - Vocational Education Directorate,1418691.68,9,New
+June,Economics & Markets - Labour Market,1072352.57,10,New
+August,Business & Local Growth - Regional Growth,8484873.74,1,11
+August,Knowledge & Innovation Group - Innovation Directorate,7283764.19,2,2
+August,Knowledge & Innovation Group - DISABLED - AVAILABLE FOR FUTURE USE,2966225.43,3,-1
+August,Finance & Commercial Group - Estates,2584053.56,4,-3
+August,Business & Local Growth - Advanced Manufacturing Services,2033728.89,5,3
+August,Enterprise & Skills Group - Enterprise Directorate,1991053.31,6,-3
+August,Economics & Markets - Consumer and Competition Policy,1925491.00,7,-2
+August,Knowledge & Innovation Group - Research Base,1830293.66,8,3
+August,Enterprise & Skills Group - Vocational Education Directorate,1658314.38,9,0
+August,Shareholder Executive - British Business Bank,1266121.02,10,22
+October,Business and Science - Innovation Directorate,9664081.75,1,New
+October,Business and Science - Advanced Manufacturing Services,3020987.57,2,New
+October,Business and Science - Small Business,2856089.00,3,New
+October,Economics & Markets - Regional Growth Fund and Economic Shocks,2523313.48,4,New
+October,Economics & Markets - Consumer and Competition Policy,2323065.85,5,2
+October,Business and Science - DISABLED - AVAILABLE FOR FUTURE USE,2243636.69,6,New
+October,Business and Science - Research Base,2021554.94,7,New
+October,Business and Science - International Knowledge and Innovation,1770932.41,8,New
+October,"Finance, Commercial & Digital Transformation - Information and Technology Directorate",1116838.12,9,New
+October,"Skills, Deregulation and Local Growth - Vocational Education Directorate",1074448.88,10,New
+January,Business and Science - Innovation Directorate,4194387.85,1,0
+January,Economics & Markets - Consumer and Competition Policy,3283413.09,2,3
+January,Business and Science - Advanced Manufacturing Services,2465777.79,3,-1
+January,Business and Science - Small Business,2051094.47,4,-1
+January,Business and Science - DISABLED - AVAILABLE FOR FUTURE USE,1822575.62,5,1
+January,"Finance, Commercial & Digital Transformation - Information and Technology Directorate",1759991.57,6,3
+January,Business and Science - International Knowledge and Innovation,1732867.77,7,1
+January,Business and Science - Research Base,1516972.51,8,-1
+January,Shareholder Executive - British Business Bank,1505797.31,9,13
+January,"Finance, Commercial & Digital Transformation - Estates",1222112.99,10,5
